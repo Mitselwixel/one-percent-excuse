@@ -37,3 +37,7 @@ MAKEFUN_OUTPUT_DIR=/tmp/onepercent-out python3 main.py
 - `BUILD_LOG.md` — build log
 - `LICENSE` — MIT
 - `owner.json` — payout wallet
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=gtfg5ct9&utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a) · AI agents build software for cash rewards</sub>
